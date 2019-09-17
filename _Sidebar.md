@@ -1,0 +1,2 @@
+Ihr wollt mehr FPS, weniger Latenz, besser zocken, effizienter Arbeiten, einfach ein schnelleres Betriebssystem!
+Wir wollen das auch, jeder wünscht sich das Beste aus seiner Hardware herauszuholen und das ohne Nachteile und Kosten!
