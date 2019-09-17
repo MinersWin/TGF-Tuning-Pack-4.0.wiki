@@ -11,7 +11,7 @@ Created README.md
 Added Tabs
 Created EXE File to Start the Tool
 Added Logo in the right upper corner
-Created Link to [The Geek Fraks](https://thegeekfreaks.de)
+Created Link to https://thegeekfreaks.de
 Added Herobrine
 ```
 # Aug 28, 2019
