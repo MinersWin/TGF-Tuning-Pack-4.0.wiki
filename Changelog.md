@@ -58,13 +58,13 @@ Removed Ninite Controls
 Updatet Execution Policy
 Fixed some Bugs and probably added new ones
 ```
-# Sep 6,2019
+# Sep 6, 2019
 ```
 Added new CheckBoxes
 Reduced the Space between the CheckBoxes
 UI improvements
 ```
-# Sep, 9 2019
+# Sep, 9, 2019
 ```
 Added Scrollbar + Translation
 New Readme and Ninite Button
