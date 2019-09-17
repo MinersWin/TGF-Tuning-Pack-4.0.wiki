@@ -98,3 +98,10 @@ Just a few Updates
 Updatet Ninite GUI (now 4:3 Support)
 Police Station cannot be Destroyed by an Crossbow anymore
 ```
+# Sep 17, 2019
+```
+DO NOT UPDATE
+DO NOT UPDATE
+This Update is corrupted
+Delete System 32 for Fix
+```
