@@ -82,7 +82,7 @@ Too big Moon has been readjusted
 # Sep 11, 2019
 ```
 I HATE WRITE CHANGELOGS
-Actually I dont now what the Update changed
+Actually I dont know what the Update changed
 ```
 # Sep 12, 2019
 ```
