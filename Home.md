@@ -1,1 +1,2 @@
-Welcome to the TGF-Tuning-Pack-4.0 wiki!
+# Changelog
+[Click](https://github.com/MinersWin/TGF-Tuning-Pack-4.0/wiki/Changelog)
