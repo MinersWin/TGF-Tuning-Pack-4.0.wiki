@@ -105,3 +105,13 @@ DO NOT UPDATE
 This Update is corrupted
 Delete System 32 for Fix
 ```
+# Sep 18, 2019
+````
+Added Recommended Template
+you can use it
+just try it
+Updated Ninite GUI
+Added Auto Updater, well its just a Version Checker
+Peter let couple nasty bugs slip into our last release, these have been fixed
+Fired Peter
+```
