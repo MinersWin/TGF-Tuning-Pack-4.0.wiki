@@ -115,3 +115,8 @@ Added Auto Updater, well its just a Version Checker
 Peter let couple nasty bugs slip into our last release, these have been fixed
 Fired Peter
 ```
+# Sep 20, 2019
+```
+Colors are now Illegal
+Glas Windows in the Bedroom can now be broken and eaten
+```
