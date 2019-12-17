@@ -201,7 +201,7 @@ Fixed some Tools
 Brew Coffee
 ```
 
-Dec 13, 2019
+# Dec 13, 2019
 ```
 Fixed Crash on Startup
 Added Mouse Tweak Option
@@ -218,7 +218,7 @@ Updatet Translation
 Templates Overhaul
 ```
 
-Dec 16, 2019
+# Dec 16, 2019
 ```
 -2 Panel, 7 Textboxen und 2 Buttons entfernt
 -Options Tab entfernt
