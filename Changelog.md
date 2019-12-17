@@ -120,3 +120,110 @@ Fired Peter
 Colors are now Illegal
 Glas Windows in the Bedroom can now be broken and eaten
 ```
+#Sep 24, 2019
+```
+Added RESET Button
+Added 22 new Tools
+Added SSL Cleanup
+Added Temp Cleanup
+Added USB Cleanup
+Added Tool Downloader
+```
+
+# Sep 25, 2019
+```
+Added Icons
+Added a few Tool Tips
+Sep 26, 2019
+Added Park Control
+Added some Recovery Features
+```
+
+# Oct 2, 2019
+```
+awkward hugging made less likely to cause errors
+Added System-Recovery
+Added Recovery to Reboot Button
+```
+
+# Oct 22, 2019
+```
+Removed happiness from the game
+Fixed Spelling Errors
+Fixed Refresh Bug
+Kill Process, IE_Clean CCleaner, Bleachbit Integration
+# Oct 28, 2019
+Integrated Temp File Cleanup, Drive Cleanup, Erase Cache
+Dogs now have a realistic poop system
+```
+
+# Nov 4, 2019
+```
+GUI Design Updates
+Added some shit
+Added English Translation
+Added German Translation
+```
+
+# Nov 5, 2019
+```
+Finished Scheduled Scripts
+Finished Remove Windows Default Apps Script
+Finished Remove OneDrive Script
+Finished Telemetry Block Script
+Finished Windows Server Blocking
+Added Mouse Fix
+Added Registry Tweaks
+Fixed an issue seeing phantom customers spawning out of tables during crowded services.
+```
+
+# Nov 6, 2019
+```
+Finished Registry Tweaks
+Updatet Mouse Fix
+```
+
+# Nov 7, 2019
+```
+Finished Remove Service Tools
+Replaced Write-Host with Write-Output
+# Nov 13, 2019
+Updated Languagescripts
+Added Config
+beds can be broken by overuse (but don't explode)
+# Nov 14, 2019
+I dont know, very Fixed!
+
+# Dec 05-07, 2019
+Added Auto Config Check
+Fully Integrated Scheduled Tasks
+Fixed some Tools
+Brew Coffee
+```
+
+Dec 13, 2019
+```
+Fixed Crash on Startup
+Added Mouse Tweak Option
+Fixed Progressbar Label Error
+Added Remove 3D-Viewer, Bing, Zune, Photo, Windows Community, Solitare, Phone, Soundrec, Camera, People, OfficeLive, XBox
+Added IE11 Tweaks
+Added Libary Tweaks
+Added Update Tweaks
+Added Defender Tweaks
+Added Telemetry Block
+Added Microsoft Server Block
+Added Function to Calculate the Window Scaling
+Updatet Translation
+Templates Overhaul
+```
+
+Dec 16, 2019
+```
+-2 Panel, 7 Textboxen und 2 Buttons entfernt
+-Options Tab entfernt
++Alle Messages und TextBoxen sind jetzt je nach Sprachauswahl in Deutsch und Englisch Übersetzt
++Registry Backup
+Sollte ein Update gefunden werden erscheint eine Meldung, in welcher gefragt wird, ob der Download gestartet wird. Sollte "JA" geklickt werden startet der Download im Browser. Sollte Nein geklickt werden wird das Programm ohne Update weiterlaufen. Sollte Abbrechen geklickt werden Beendet sich das Programm.
+Ein Auto Updater kommt in einer der folgenden Versionen.
+```
