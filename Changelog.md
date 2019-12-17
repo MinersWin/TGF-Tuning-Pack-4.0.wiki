@@ -193,8 +193,10 @@ Added Config
 beds can be broken by overuse (but don't explode)
 # Nov 14, 2019
 I dont know, very Fixed!
+```
 
 # Dec 05-07, 2019
+```
 Added Auto Config Check
 Fully Integrated Scheduled Tasks
 Fixed some Tools
