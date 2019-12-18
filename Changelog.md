@@ -222,10 +222,16 @@ Templates Overhaul
 
 # Dec 16, 2019
 ```
--2 Panel, 7 Textboxen und 2 Buttons entfernt
--Options Tab entfernt
+2 Panel, 7 Textboxen und 2 Buttons entfernt
+Options Tab entfernt
 +Alle Messages und TextBoxen sind jetzt je nach Sprachauswahl in Deutsch und Englisch Übersetzt
 +Registry Backup
 Sollte ein Update gefunden werden erscheint eine Meldung, in welcher gefragt wird, ob der Download gestartet wird. Sollte "JA" geklickt werden startet der Download im Browser. Sollte Nein geklickt werden wird das Programm ohne Update weiterlaufen. Sollte Abbrechen geklickt werden Beendet sich das Programm.
 Ein Auto Updater kommt in einer der folgenden Versionen.
 ```
+
+# Dec 19, 2019
+```
+0-DAY Patch for Set-ExecutionPolicy -Unrestricted
+Tool ist direkt startbar ohne Probleme
+Mysteriöse Fixes
